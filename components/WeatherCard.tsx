@@ -1,8 +1,8 @@
 // components/WeatherCard.tsx
 import React from 'react';
-import { View, StyleSheet, Text, Image, ActivityIndicator } from 'react-native';
-import { ThemedView } from './themed-view';
+import { ActivityIndicator, Image, StyleSheet, Text } from 'react-native';
 import { ThemedText } from './themed-text';
+import { ThemedView } from './themed-view';
 
 type Props = {
   weather?: any;
@@ -48,7 +48,7 @@ const styles = StyleSheet.create({
   card: {
     padding: 18,
     borderRadius: 12,
-    backgroundColor: '#E6F4FE',
+    backgroundColor: '#30709eff',
     alignItems: 'center',
     marginTop: 12,
   },
