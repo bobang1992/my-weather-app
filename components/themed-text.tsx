@@ -1,8 +1,8 @@
 // components/themed-text.tsx
-import React from 'react';
-import { Text, TextProps, StyleSheet } from 'react-native';
-import { useColorScheme } from '@/hooks/useColorScheme';
 import { Colors } from '@/constants/theme';
+import { useColorScheme } from '@/hooks/useColorScheme';
+import React from 'react';
+import { StyleSheet, Text, TextProps } from 'react-native';
 
 export type ThemedTextProps = TextProps & {
   type?: 'default' | 'title' | 'subtitle' | 'link';
@@ -22,5 +22,5 @@ const styles = StyleSheet.create({
   default: { fontSize: 16 },
   title: { fontSize: 28, fontWeight: '700' },
   subtitle: { fontSize: 18, fontWeight: '600' },
-  link: { fontSize: 16, color: '#0a7ea4' },
+  link: { fontSize: 16, color: '#054458ff' },
 });
