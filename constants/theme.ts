@@ -4,7 +4,7 @@ import { Platform } from 'react-native';
 export const Colors = {
   light: {
     text: '#11181C',
-    background: '#FFFFFF',
+    background: '#1016c2ff',
     tint: '#0a7ea4',
     icon: '#687076',
   },

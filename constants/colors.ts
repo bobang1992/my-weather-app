@@ -6,5 +6,5 @@ export const colors = {
   border: "#444B6E",          // Border color
   textPrimary: "#FFFFFF",     // Main text color
   textSecondary: "#A0A0B2",   // Secondary text
-  accent: "#4FC3F7",          // Button and highlight color (light blue)
+  accent: "#0a1920ff",          // Button and highlight color (light blue)
 };
